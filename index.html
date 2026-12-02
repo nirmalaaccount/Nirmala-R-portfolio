@@ -94,31 +94,11 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:#6d797e;font-s
 </header>
 
 <section id="work"><div class="wrap">
-<div class="section-top"><div class="label">01 — Selected work</div><h2>Selected work across commerce, social, and wedding planning.</h2></div>
+<div class="section-top"><div class="label">01 — Selected work</div><h2>Selected work across wedding planning, product teams, and fintech.</h2></div>
 <div class="projects">
 
-<a class="project" data-preview="meesho" href="https://nirmalaaccount.github.io/Nirmala-R-portfolio/meesho-case-study.html" target="_blank" rel="noopener">
-<div class="num">01</div>
-<div class="project-main">
-  <h3>Meesho</h3>
-  <div class="meta">E-commerce · Trust & discovery</div>
-  <p>Redesigning the shopping journey around confidence, product discovery, and richer decision-making.</p>
-</div>
-<div class="arrow">↗</div>
-</a>
-
-<a class="project" data-preview="snap" href="https://nirmalaaccount.github.io/Nirmala-R-portfolio/productpulse-ai-casestudy.html" target="_blank" rel="noopener">
-<div class="num">02</div>
-<div class="project-main">
-  <h3>Snapchat</h3>
-  <div class="meta">Social · Feature discovery</div>
-  <p>Exploring clearer navigation and feature discovery while keeping Camera and Chat at the center.</p>
-</div>
-<div class="arrow">↗</div>
-</a>
-
 <a class="project" data-preview="wed" href="https://nirmalaaccount.github.io/Nirmala-R-portfolio/wedassist-casestudy.html" target="_blank" rel="noopener">
-<div class="num">03</div>
+<div class="num">01</div>
 <div class="project-main">
   <h3>WedAssist</h3>
   <div class="meta">Wedding planning · In-house product</div>
@@ -126,6 +106,27 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:#6d797e;font-s
 </div>
 <div class="arrow">↗</div>
 </a>
+
+<a class="project" data-preview="pulse" href="https://nirmalaaccount.github.io/Nirmala-R-portfolio/productpulse-ai-casestudy.html" target="_blank" rel="noopener">
+<div class="num">02</div>
+<div class="project-main">
+  <h3>ProductPulse AI</h3>
+  <div class="meta">Product teams · AI workspace</div>
+  <p>A connected workspace that helps product teams see project health, track decisions and brief themselves from sources they can check.</p>
+</div>
+<div class="arrow">↗</div>
+</a>
+
+<a class="project" data-preview="sub" href="https://nirmalaaccount.github.io/Nirmala-R-portfolio/subscription-tracker-case-study.html" target="_blank" rel="noopener">
+<div class="num">03</div>
+<div class="project-main">
+  <h3>Subscription Tracker</h3>
+  <div class="meta">Fintech · UPI concept</div>
+  <p>Helping people see upcoming subscription payments and trial deadlines before money is deducted.</p>
+</div>
+<div class="arrow">↗</div>
+</a>
+
 
 </div></div></section>
 
@@ -227,7 +228,7 @@ window.addEventListener('pointermove',e=>{
 function loop(){mx+=(tx-mx)*.18;my+=(ty-my)*.18;cursor.style.left=mx+'px';cursor.style.top=my+'px';requestAnimationFrame(loop)}loop();
 
 const previewImg=document.getElementById('preview-img');
-const previewImages={meesho:'assets/meesho-hero.png',snap:'assets/snapchat-hero.png',wed:'assets/wedassist-hero.jpg'};
+const previewImages={wed:'assets/wedassist-hero.jpg',pulse:'assets/productpulse-hero.jpg',sub:'assets/subscription-tracker-hero.jpg'};
 document.querySelectorAll('.project').forEach(item=>{
  item.addEventListener('mouseenter',()=>{
   preview.className='preview show '+item.dataset.preview;
